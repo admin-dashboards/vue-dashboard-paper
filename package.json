@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint",
     "lint-fix": "vue-cli-service lint --fix",
     "serve": "vue-cli-service serve --open",
-    "dev": "npm run serve",
+    "dev": "node init && npm run serve",
     "test": "wdio",
     "e2e": "npm test -- wdio.conf.dev.js",
     "generateKitProDashboard": "reg-cli ./screenshots/latest/ ./screenshots/baseline/ ./screenshots/diff/ -R ./reportKitFree.html && open ./reportKitFree.html"
