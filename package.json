@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "e2e": "node test/e2e/runner.js",
     "lint": "vue-cli-service lint",
     "lint-fix": "vue-cli-service lint --fix",
     "serve": "vue-cli-service serve --open",
-    "dev": "npm run serve"
+    "dev": "node init && npm run serve"
   },
   "dependencies": {
     "bootstrap": "^4.0.0",
